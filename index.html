@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en" class="js-enabled">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIDIBAY Digital Solutions | Interactive Website Showroom &amp; Web Development</title>
+  <meta name="description" content="SIDIBAY Digital Solutions — DESIGN • BUILD • INNOVATE. Explore our interactive website showroom, compare packages, and request a custom website built for your business." />
+  <meta name="keywords" content="SIDIBAY Digital Solutions, Website Showroom, Web Design Sierra Leone, Restaurant Websites, E-commerce, Hotel Websites, School Websites" />
+  <meta name="author" content="SIDIBAY Digital Solutions" />
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CONTINUOUS SCROLL PROGRESS BAR -->
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- NAVIGATION BAR -->
+  <header id="mainHeader" class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <img src="assets/logo.png" alt="SIDIBAY Digital Solutions Emblem" onerror="this.style.display='none'" />
+        <div class="brand-copy">
+          <span class="brand-name">SIDIBAY</span>
+          <span class="brand-sub">DIGITAL SOLUTIONS</span>
+        </div>
+      </a>
+
+      <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle Menu">
+        ☰
+      </button>
+
+      <nav id="navLinks" class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#showroom" class="nav-link">Showroom</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button type="button" class="btn btn-champagne btn-sm" onclick="openOrderModal('', '')">REQUEST A WEBSITE</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ====================================================================
+         1. HOME — CINEMATIC FUTURISTIC 3D CITY & LIQUID-GLASS ENVIRONMENT
+         ==================================================================== -->
+    <section id="home" class="env-hero">
+                  <!-- 16:9 Looping Video + Smooth Crossfade Architectural Photo -->
+      <div class="hero-media-wrap" aria-hidden="true">
+        <video
+          id="heroBgVideo"
+          class="hero-video"
+          src="assets/video/city-showroom.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="assets/images/hero-photo.jpg"
+        ></video>
+        <div class="hero-crossfade-photo"></div>
+        <div class="hero-cinematic-veil"></div>
+      </div>
+
+      <!-- Floating Liquid-Glass 3D Geometry & Particles -->
+      <div class="liquid-orb orb-champagne" aria-hidden="true"></div>
+      <div class="liquid-orb orb-sage" aria-hidden="true"></div>
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-copy" data-parallax="0.1">
+          <div class="brand-pill hero-stagger">
+            <span>SIDIBAY DIGITAL SOLUTIONS</span>
+            <span class="pill-sep">•</span>
+            <span>DESIGN • BUILD • INNOVATE</span>
+          </div>
+
+          <h1 class="hero-title hero-stagger">
+            WE BUILD DIGITAL EXPERIENCES THAT MOVE BUSINESSES FORWARD.
+          </h1>
+
+          <p class="hero-lead hero-stagger">
+            Professional websites designed to help businesses establish their online presence, attract customers and grow.
+          </p>
+
+          <div class="hero-actions hero-stagger">
+            <a href="#showroom" class="btn btn-champagne btn-shimmer">EXPLORE OUR SOLUTIONS</a>
+            <button type="button" class="btn btn-glass-light" onclick="openOrderModal('', '')">REQUEST A WEBSITE</button>
+          </div>
+        </div>
+
+        <!-- Floating 3D Liquid-Glass Showroom Preview Card -->
+        <div class="hero-3d-stage hero-stagger" data-parallax="-0.06">
+          <div id="tiltCard" class="liquid-glass-panel">
+            <div class="panel-header">
+              <span class="panel-dot"></span><span class="panel-dot"></span><span class="panel-dot"></span>
+              <span class="panel-label">INTERACTIVE SHOWROOM • 9 INDUSTRIES</span>
+            </div>
+            <div class="panel-body">
+              <div class="holo-tile">
+                <span class="tile-tag">LIVE DEMONSTRATIONS</span>
+                <strong>Explore Working Website Models</strong>
+                <p>Preview restaurant, e-commerce, hotel, school, corporate &amp; portfolio builds before ordering.</p>
+              </div>
+              <div class="holo-split">
+                <div class="holo-tile">
+                  <span class="tile-tag">TAILORED PACKAGES</span>
+                  <strong>Basic • Professional • Premium</strong>
+                </div>
+                <div class="holo-tile">
+                  <span class="tile-tag">RESPONSIVE &amp; SECURE</span>
+                  <strong>Mobile, Tablet &amp; Desktop</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ====================================================================
+         2. ABOUT — WARM ARCHITECTURAL STUDIO ENVIRONMENT
+         ==================================================================== -->
+    <section id="about" class="env-about">
+      <div class="container about-grid">
+        <div class="reveal reveal-left">
+          <span class="eyebrow-sage">ABOUT SIDIBAY DIGITAL SOLUTIONS</span>
+          <h2 class="section-title">Thoughtful Web Craftsmanship for Modern Businesses &amp; Professionals</h2>
+          <p class="body-text">
+            SIDIBAY Digital Solutions is a modern website design and development service dedicated to helping businesses, institutions, and individuals establish a credible, welcoming, and high-performing online presence.
+          </p>
+          <p class="body-text" style="margin-top: 1rem;">
+            From restaurants, hotels, and online shops to schools, corporate firms, and personal portfolios, we combine clean visual architecture with responsive engineering so every visitor enjoys a seamless experience on any device.
+          </p>
+        </div>
+
+        <!-- 7-Stage Transparent Development Process Card -->
+        <div class="studio-glass-card reveal reveal-right">
+          <span class="eyebrow-champagne">OUR 7-STAGE DEVELOPMENT APPROACH</span>
+          <h3>Every Project Begins With Understanding Your Needs</h3>
+          <ol class="process-steps-list">
+            <li><strong>1. Discover</strong> — Understand your business, audience, and requirements.</li>
+            <li><strong>2. Plan</strong> — Discuss the structure, features, and transparent quotation.</li>
+            <li><strong>3. Design</strong> — Craft the visual interface and brand experience.</li>
+            <li><strong>4. Build</strong> — Develop the agreed responsive website cleanly.</li>
+            <li><strong>5. Test</strong> — Verify speed, mobile responsiveness, and functionality.</li>
+            <li><strong>6. Launch</strong> — Publish your approved website with HTTPS security.</li>
+            <li><strong>7. Support</strong> — Provide agreed maintenance and content updates.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. SERVICES — MULTI-INDUSTRY ARCHITECTURAL ENVIRONMENT
+         ==================================================================== -->
+    <section id="services" class="env-services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow-sage">OUR CAPABILITIES</span>
+          <h2 class="section-title">Website Solutions Tailored to Your Industry</h2>
+          <p class="section-sub">We design, build, and maintain responsive websites crafted around your business goals, customers, and brand personality.</p>
+        </div>
+
+        <div class="grid-4 stagger-group">
+          <article class="service-glass-card stagger-item">
+            <span class="card-num">01</span>
+            <h3>Business Website Development</h3>
+            <p>Credible company websites presenting your services, team, and contact channels clearly to attract new clients.</p>
+          </article>
+
+          <article class="service-glass-card stagger-item">
+            <span class="card-num">02</span>
+            <h3>Restaurant Website Development</h3>
+            <p>Appetizing digital menus, food galleries, opening hours, and table reservation or order enquiry workflows.</p>
+          </article>
+
+          <article class="service-glass-card stagger-item">
+            <span class="card-num">03</span>
+            <h3>E-Commerce Development</h3>
+            <p>Organized product catalogues, item showcases, shopping cart workflows, and customer order request integrations.</p>
+          </article>
+
+          <article class="service-glass-card stagger-item">
+            <span class="card-num">04</span>
+            <h3>Hotel &amp; Hospitality Websites</h3>
+            <p>Room and suite galleries, guest amenities, location highlights, and direct booking enquiry experiences.</p>
+          </article>
+
+          <article class="service-glass-card stagger-item">
+            <span class="card-num">05</span>
+            <h3>Educational Websites</h3>
+            <p>Structured portals for schools and training institutes featuring programmes, admissions info, and announcements.</p>
+          </article>
+
+          <article class="service-glass-card stagger-item">
+            <span class="card-num">06</span>
+            <h3>Personal Portfolio Websites</h3>
+            <p>Elegant digital portfolios for professionals, creatives, consultants, and engineers to showcase projects and CVs.</p>
+          </article>
+
+          <article class="service-glass-card stagger-item">
+            <span class="card-num">07</span>
+            <h3>Custom Website Development</h3>
+            <p>Specialized web layouts, interactive calculators, booking systems, and custom features built to your exact specification.</p>
+          </article>
+
+          <article class="service-glass-card stagger-item">
+            <span class="card-num">08</span>
+            <h3>Website Maintenance &amp; Updates</h3>
+            <p>Ongoing content updates, security monitoring, speed checks, and technical support so your site stays fresh.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+            <!-- ====================================================================
+         4. INTERACTIVE WEBSITE SHOWROOM (8-PRODUCT CINEMATIC CROSSFADE STAGE)
+         ==================================================================== -->
+    <section id="showroom" class="env-showroom">
+      <div class="container">
+        <div class="section-head reveal" style="margin-bottom: 2.25rem;">
+          <span class="eyebrow-champagne">INTERACTIVE DIGITAL SHOWROOM</span>
+          <h2 class="section-title text-ivory">EXPLORE OUR WEBSITE SHOWROOM</h2>
+          <p class="section-sub text-warm-silver">
+            Preview our 8 commercial website solutions. Open any working demonstration or request a customized version built for your business.
+          </p>
+        </div>
+
+        <!-- Single-Stage Cinematic Crossfade Frame (All 8 Products) -->
+        <div class="showroom-stage reveal" id="showroomStage" aria-roledescription="carousel" aria-label="Commercial Website Products">
+          <!-- Slide 1: Restaurant (Flagship) -->
+          <article class="showroom-slide active" data-index="0">
+            <div class="slide-bg" style="background-image: url('assets/images/showroom-restaurant.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="showroom-badge">01 / 08 • FLAGSHIP 3D PRODUCT • DINING</span>
+              <h3>Restaurant Websites</h3>
+              <p>Interactive 3D round dining table experience, detailed digital menus, functional online ordering basket, reservations, delivery/collection, and management dashboard.</p>
+              <div class="slide-actions">
+                <a href="demos/restaurant.html" target="_blank" rel="noopener" class="btn btn-glass-light">VIEW LIVE DEMO ↗</a>
+                <button type="button" class="btn btn-champagne btn-shimmer" onclick="openOrderModal('Restaurant Websites', 'PROFESSIONAL')">ORDER THIS WEBSITE</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2: Hotel & Apartments (Flagship) -->
+          <article class="showroom-slide" data-index="1">
+            <div class="slide-bg" style="background-image: url('assets/images/showroom-hotel.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="showroom-badge">02 / 08 • FLAGSHIP 3D PRODUCT • HOSPITALITY</span>
+              <h3>Hotel &amp; Apartments Websites</h3>
+              <p>Cinematic 3D architectural property walkthrough, interactive rooms and apartments, amenities, booking availability, and hotel management dashboard.</p>
+              <div class="slide-actions">
+                <a href="demos/hotel.html" target="_blank" rel="noopener" class="btn btn-glass-light">VIEW LIVE DEMO ↗</a>
+                <button type="button" class="btn btn-champagne btn-shimmer" onclick="openOrderModal('Hotel and Hospitality Websites', 'PROFESSIONAL')">ORDER THIS WEBSITE</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3: E-commerce / Online Shop -->
+          <article class="showroom-slide" data-index="2">
+            <div class="slide-bg" style="background-image: url('assets/images/showroom-shop.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="showroom-badge">03 / 08 • RETAIL &amp; COMMERCE</span>
+              <h3>E-commerce / Online Shop</h3>
+              <p>Structured product catalogues, item details, interactive shopping cart flow, and streamlined customer order management.</p>
+              <div class="slide-actions">
+                <a href="demos/ecommerce.html" target="_blank" rel="noopener" class="btn btn-glass-light">VIEW LIVE DEMO ↗</a>
+                <button type="button" class="btn btn-champagne btn-shimmer" onclick="openOrderModal('Online Shop / E-commerce Websites', 'PROFESSIONAL')">ORDER THIS WEBSITE</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 4: Real Estate -->
+          <article class="showroom-slide" data-index="3">
+            <div class="slide-bg" style="background-image: url('assets/images/showroom-realestate.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="showroom-badge">04 / 08 • PROPERTY &amp; DEVELOPMENT</span>
+              <h3>Real Estate Websites</h3>
+              <p>Property listing galleries with location filters, floor specifications, visual tours, and direct viewing appointment requests.</p>
+              <div class="slide-actions">
+                <a href="demos/realestate.html" target="_blank" rel="noopener" class="btn btn-glass-light">VIEW LIVE DEMO ↗</a>
+                <button type="button" class="btn btn-champagne btn-shimmer" onclick="openOrderModal('Real Estate Websites', 'PROFESSIONAL')">ORDER THIS WEBSITE</button>
+              </div>
+            </div>
+          </article>
+          <!-- Slide 5: School / Education -->
+          <article class="showroom-slide" data-index="4">
+            <div class="slide-bg" style="background-image: url('assets/images/showroom-school.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="showroom-badge">05 / 08 • ACADEMIC &amp; TRAINING</span>
+              <h3>School / Education Websites</h3>
+              <p>Clear institutional portals presenting academic programmes, admissions guidance, campus announcements, and parent enquiry channels.</p>
+              <div class="slide-actions">
+                <a href="demos/school.html" target="_blank" rel="noopener" class="btn btn-glass-light">VIEW LIVE DEMO ↗</a>
+                <button type="button" class="btn btn-champagne btn-shimmer" onclick="openOrderModal('School and Educational Websites', 'PROFESSIONAL')">ORDER THIS WEBSITE</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 6: Corporate / Company -->
+          <article class="showroom-slide" data-index="5">
+            <div class="slide-bg" style="background-image: url('assets/images/showroom-corporate.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="showroom-badge">06 / 08 • ENTERPRISE &amp; ORGANISATIONS</span>
+              <h3>Corporate / Company Websites</h3>
+              <p>Authoritative company platforms showcasing organizational capabilities, documented projects, leadership, and consultation requests.</p>
+              <div class="slide-actions">
+                <a href="demos/corporate.html" target="_blank" rel="noopener" class="btn btn-glass-light">VIEW LIVE DEMO ↗</a>
+                <button type="button" class="btn btn-champagne btn-shimmer" onclick="openOrderModal('Company and Corporate Websites', 'PROFESSIONAL')">ORDER THIS WEBSITE</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 7: Personal Portfolio -->
+          <article class="showroom-slide" data-index="6">
+            <div class="slide-bg" style="background-image: url('assets/images/showroom-portfolio.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="showroom-badge">07 / 08 • PROFESSIONALS &amp; CREATIVES</span>
+              <h3>Personal Portfolio Websites</h3>
+              <p>Refined personal brand platforms for executives, engineers, consultants, and creatives featuring skills, work archives, and direct contact.</p>
+              <div class="slide-actions">
+                <a href="demos/portfolio.html" target="_blank" rel="noopener" class="btn btn-glass-light">VIEW LIVE DEMO ↗</a>
+                <button type="button" class="btn btn-champagne btn-shimmer" onclick="openOrderModal('Personal Portfolio Websites', 'PROFESSIONAL')">ORDER THIS WEBSITE</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 8: Business / Professional Services -->
+          <article class="showroom-slide" data-index="7">
+            <div class="slide-bg" style="background-image: url('assets/images/showroom-business.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="showroom-badge">08 / 08 • COMMERCIAL &amp; LOCAL SERVICES</span>
+              <h3>Business / Professional Services Websites</h3>
+              <p>High-trust websites for clinics, consultancies, agencies, and service providers engineered to showcase services and capture client enquiries.</p>
+              <div class="slide-actions">
+                <a href="demos/business.html" target="_blank" rel="noopener" class="btn btn-glass-light">VIEW LIVE DEMO ↗</a>
+                <button type="button" class="btn btn-champagne btn-shimmer" onclick="openOrderModal('Business and Service Websites', 'PROFESSIONAL')">ORDER THIS WEBSITE</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Navigation Indicators for All 8 Products -->
+          <div class="showroom-indicators" role="tablist" aria-label="Select Showroom Product">
+            <button type="button" class="indicator-dot active" data-slide="0" aria-label="1. Restaurant Websites"></button>
+            <button type="button" class="indicator-dot" data-slide="1" aria-label="2. Hotel and Apartments Websites"></button>
+            <button type="button" class="indicator-dot" data-slide="2" aria-label="3. E-commerce / Online Shop"></button>
+            <button type="button" class="indicator-dot" data-slide="3" aria-label="4. Real Estate Websites"></button>
+            <button type="button" class="indicator-dot" data-slide="4" aria-label="5. School / Education Websites"></button>
+            <button type="button" class="indicator-dot" data-slide="5" aria-label="6. Corporate / Company Websites"></button>
+            <button type="button" class="indicator-dot" data-slide="6" aria-label="7. Personal Portfolio Websites"></button>
+            <button type="button" class="indicator-dot" data-slide="7" aria-label="8. Business / Professional Services Websites"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. PRICING & PACKAGES (PEARL WHITE & CHAMPAGNE GOLD ENVIRONMENT)
+         ==================================================================== -->
+    <section id="pricing" class="env-pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow-sage">TRANSPARENT PACKAGE TIERS</span>
+          <h2 class="section-title">Website Packages &amp; Custom Quotations</h2>
+          <p class="section-sub">
+            Select a category to view package guidance, or request a tailored quotation. Final pricing depends on your number of pages, features, integrations, and project complexity.
+          </p>
+        </div>
+
+        <!-- Category Selector for Package Context -->
+        <div class="pricing-category-bar reveal">
+          <label for="pricingCategorySelect">Preview Package Scope For:</label>
+          <select id="pricingCategorySelect">
+            <option value="Restaurant Websites">Restaurant Websites</option>
+            <option value="Online Shop / E-commerce Websites">Online Shop / E-commerce Websites</option>
+            <option value="Hotel and Hospitality Websites">Hotel and Hospitality Websites</option>
+            <option value="School and Educational Websites">School and Educational Websites</option>
+            <option value="Company and Corporate Websites" selected>Company and Corporate Websites</option>
+            <option value="Personal Portfolio Websites">Personal Portfolio Websites</option>
+            <option value="Real Estate Websites">Real Estate Websites</option>
+            <option value="Business and Service Websites">Business and Service Websites</option>
+            <option value="Custom Website Solutions">Custom Website Solutions</option>
+          </select>
+        </div>
+
+        <div class="grid-3 stagger-group">
+          <!-- BASIC PACKAGE -->
+          <article class="pricing-card stagger-item">
+            <div>
+              <span class="tier-badge">BASIC</span>
+              <div class="price-placeholder">[EDITABLE PRICE • CUSTOM QUOTE]</div>
+              <p class="tier-desc">For individuals and small businesses that need a clean, credible starting website.</p>
+              <ul class="tier-features">
+                <li>Up to 1–3 responsive pages (Home, About, Contact)</li>
+                <li>Mobile, tablet &amp; desktop responsive layout</li>
+                <li>Direct enquiry / contact form integration</li>
+                <li>WhatsApp &amp; email quick-connect buttons</li>
+                <li>Basic SEO page titles &amp; descriptions</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-sage-outline" style="width:100%;" onclick="orderFromPricing('BASIC')">
+              ORDER NOW
+            </button>
+          </article>
+
+          <!-- PROFESSIONAL PACKAGE -->
+          <article class="pricing-card pricing-featured stagger-item">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                <span class="tier-badge gold">PROFESSIONAL</span>
+                <span class="recommended-tag">POPULAR CHOICE</span>
+              </div>
+              <div class="price-placeholder">[EDITABLE PRICE • CUSTOM QUOTE]</div>
+              <p class="tier-desc">For growing businesses that need richer pages, interactive showcases, and stronger online presentation.</p>
+              <ul class="tier-features">
+                <li>Up to 5–7 custom-designed responsive pages</li>
+                <li>Menu, room, programme, or service showcase</li>
+                <li>Photo gallery &amp; interactive enquiry / booking forms</li>
+                <li>On-page SEO structure &amp; Google Maps alignment</li>
+                <li>30 days of post-launch technical support</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-champagne btn-shimmer" style="width:100%;" onclick="orderFromPricing('PROFESSIONAL')">
+              ORDER NOW
+            </button>
+          </article>
+
+          <!-- PREMIUM PACKAGE -->
+          <article class="pricing-card stagger-item">
+            <div>
+              <span class="tier-badge">PREMIUM</span>
+              <div class="price-placeholder">[EDITABLE PRICE • CUSTOM QUOTE]</div>
+              <p class="tier-desc">For organizations requiring advanced functionality, custom design, and specialized integrations.</p>
+              <ul class="tier-features">
+                <li>8+ pages or full custom multi-section platform</li>
+                <li>Product catalogue, cart flow, or custom booking system</li>
+                <li>Tailored UI architecture &amp; brand styling</li>
+                <li>Priority performance optimization &amp; security setup</li>
+                <li>Optional ongoing monthly maintenance plan</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-sage-outline" style="width:100%;" onclick="orderFromPricing('PREMIUM')">
+              ORDER NOW
+            </button>
+          </article>
+        </div>
+
+        <p class="pricing-disclaimer reveal">
+          * All prices are confirmed in writing after reviewing your requirements. Optional monthly maintenance and content update plans are available upon request.
+        </p>
+      </div>
+    </section>
+    <!-- ====================================================================
+         6. CONTACT — WELCOMING MODERN ARCHITECTURAL ENVIRONMENT
+         ==================================================================== -->
+    <section id="contact" class="env-contact">
+      <div class="container contact-grid">
+        <div class="reveal reveal-left">
+          <span class="eyebrow-sage">GET IN TOUCH</span>
+          <h2 class="section-title">Ready to Discuss Your Website Project?</h2>
+          <p class="body-text">
+            Whether you already know which showroom style fits your business or want a custom quotation built around your goals, reach out anytime. We review every enquiry personally before providing a clear proposal.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-info-tile">
+              <span class="tile-kicker">DIRECT BUSINESS EMAIL</span>
+              <a href="mailto:osmansidibay6@gmail.com">osmansidibay6@gmail.com</a>
+            </div>
+
+            <div class="contact-info-tile">
+              <span class="tile-kicker">WHATSAPP ENQUIRIES</span>
+              <a href="https://wa.me." target="_blank" rel="noopener">
+                Chat on WhatsApp (+232 78 517 586) ↗
+              </a>
+            </div>
+
+            <div class="contact-info-tile">
+              <span class="tile-kicker">SERVICE COVERAGE</span>
+              <span>Freetown, Sierra Leone &amp; Remote International Clients</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="studio-glass-card reveal reveal-right" style="text-align:center;">
+          <span class="eyebrow-champagne">INTERACTIVE PROJECT BRIEF</span>
+          <h3>Configure &amp; Submit Your Website Request</h3>
+          <p class="body-text" style="margin: 0.75rem 0 1.5rem;">
+            Specify your website category, preferred colours, desired features, number of pages, and budget range in our guided ordering form.
+          </p>
+          <button type="button" class="btn btn-champagne btn-shimmer" style="width:100%;" onclick="openOrderModal('', '')">
+            OPEN CLIENT ORDERING FORM →
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================================================================
+       CLIENT ORDERING & ENQUIRY SYSTEM MODAL (ALL 11 REQUIRED FIELDS)
+       ==================================================================== -->
+  <div id="orderModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+    <div class="modal-box">
+      <div class="modal-top">
+        <div>
+          <span class="eyebrow-sage" style="margin-bottom:0.2rem;">SIDIBAY DIGITAL SOLUTIONS • PROJECT REQUEST</span>
+          <h3 id="orderModalTitle">Order Your Custom Website</h3>
+        </div>
+        <button type="button" id="closeOrderModal" class="btn btn-sage-outline btn-sm">✕ Close</button>
+      </div>
+
+      <p class="modal-note">
+        No automatic payment is charged here. After reviewing your requirements, we will contact you to discuss details and send a confirmed quotation.
+      </p>
+
+      <form id="clientOrderForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ordFullName">1. Full Name *</label>
+            <input type="text" id="ordFullName" name="fullName" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="ordBusinessName">2. Business or Organisation Name *</label>
+            <input type="text" id="ordBusinessName" name="businessName" placeholder="Company, school, shop, or personal brand" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ordEmail">3. Email Address *</label>
+            <input type="email" id="ordEmail" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="ordPhone">4. WhatsApp or Contact Number *</label>
+            <input type="tel" id="ordPhone" name="phone" placeholder="+232 ..." required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ordCategory">5. Website Category *</label>
+            <select id="ordCategory" name="category" required>
+              <option value="Restaurant Websites">Restaurant Websites</option>
+              <option value="Online Shop / E-commerce Websites">Online Shop / E-commerce Websites</option>
+              <option value="Hotel and Hospitality Websites">Hotel and Hospitality Websites</option>
+              <option value="School and Educational Websites">School and Educational Websites</option>
+              <option value="Company and Corporate Websites">Company and Corporate Websites</option>
+              <option value="Personal Portfolio Websites">Personal Portfolio Websites</option>
+              <option value="Real Estate Websites">Real Estate Websites</option>
+              <option value="Business and Service Websites">Business and Service Websites</option>
+              <option value="Custom Website Solutions">Custom Website Solutions</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ordPackage">6. Selected Package *</label>
+            <select id="ordPackage" name="package" required>
+              <option value="BASIC">BASIC — Starting Presence</option>
+              <option value="PROFESSIONAL" selected>PROFESSIONAL — Business Growth</option>
+              <option value="PREMIUM">PREMIUM — Advanced &amp; Custom</option>
+              <option value="CUSTOM QUOTATION">Not Sure / Request Custom Quotation</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ordColors">7. Preferred Website Colours</label>
+            <input type="text" id="ordColors" name="colors" placeholder="e.g. Ivory & Gold, Navy & White, Brand colours" />
+          </div>
+          <div class="form-group">
+            <label for="ordPages">9. Number of Pages / Estimated Size</label>
+            <input type="text" id="ordPages" name="pages" placeholder="e.g. 1 page, 5 pages, 10+ pages" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ordFeatures">8. Desired Website Features</label>
+            <input type="text" id="ordFeatures" name="features" placeholder="e.g. Booking form, menu, product catalogue, WhatsApp" />
+          </div>
+          <div class="form-group">
+            <label for="ordBudget">10. Estimated Budget Range</label>
+            <input type="text" id="ordBudget" name="budget" placeholder="e.g. Flexible / Discuss during quote" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="ordCustomNotes">11. Customisations &amp; Additional Requirements *</label>
+          <textarea id="ordCustomNotes" name="customNotes" rows="3" placeholder="Tell us what you want changed or customised (different colours, layouts, additional pages, booking features, product catalogues, or special business requirements)..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-champagne btn-shimmer" style="width:100%;">
+          SUBMIT REQUEST
+        </button>
+
+        <p id="orderFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">SIDIBAY DIGITAL SOLUTIONS</strong>
+        <p class="footer-tagline">DESIGN • BUILD • INNOVATE — Interactive Website Showroom &amp; Web Development</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#showroom">Showroom</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
