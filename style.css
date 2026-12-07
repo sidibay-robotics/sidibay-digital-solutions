@@ -1,27 +1,34 @@
 /* ==========================================================================
    SIDIBAY DIGITAL SOLUTIONS — LUXURY ARCHITECTURAL SHOWROOM (style.css)
-   Palette: Pearl Ivory (#F5F1E9), Champagne Gold (#C5A46D), Soft Sage Teal
-            (#8FAFA5), Warm White (#FFFFFF) & Soft Charcoal (#292D2B)
+   Palette: Pearl Ivory (#FAF8F4), Champagne Gold (#C5A059), Soft Sage Teal
+            (#4A7C77), Warm White (#FFFFFF) & Subtle Charcoal (#1E242B)
    ========================================================================== */
 
 :root {
-  --pearl-ivory: #f5f1e9;
+  --pearl-ivory: #faf8f4;
   --warm-white: #ffffff;
-  --champagne: #c5a46d;
+  --champagne: #c5a059;
   --champagne-dark: #a6823c;
-  --champagne-soft: rgba(197, 164, 109, 0.16);
-  --sage-teal: #8fafa5;
-  --sage-dark: #4f7368;
+  --champagne-soft: rgba(197, 160, 89, 0.16);
+  --sage-teal: #4a7c77;
+  --sage-dark: #37615d;
   --sage-tint: #ebf3f1;
-  --charcoal: #292d2b;
-  --charcoal-deep: #1b1e1c;
-  --charcoal-glass: rgba(41, 45, 43, 0.72);
-  --ink-dark: #292d2b;
+  --charcoal: #1e242b;
+  --charcoal-deep: #14181e;
+  --charcoal-glass: rgba(30, 36, 43, 0.72);
+  --ink-dark: #1e242b;
   --ink-muted: #525d6b;
-  --ink-ivory: #f5f1e9;
+  --ink-ivory: #faf8f4;
   --ink-warm-silver: #d6d3cd;
-  --border-light: rgba(197, 164, 109, 0.28);
+  --border-light: rgba(197, 160, 89, 0.28);
   --border-subtle: #e5dfd5;
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius: 14px;
+  --transition: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
 
 *, *::before, *::after {
   box-sizing: border-box;
