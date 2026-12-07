@@ -502,20 +502,20 @@
   </main>
 
   <!-- ====================================================================
-       CLIENT ORDERING & ENQUIRY SYSTEM MODAL (ALL 11 REQUIRED FIELDS)
+       CLIENT ORDERING & ENQUIRY SYSTEM MODAL
        ==================================================================== -->
   <div id="orderModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
     <div class="modal-box">
       <div class="modal-top">
         <div>
           <span class="eyebrow-sage" style="margin-bottom:0.2rem;">SIDIBAY DIGITAL SOLUTIONS • PROJECT REQUEST</span>
-          <h3 id="orderModalTitle">Order Your Custom Website</h3>
+          <h3 id="orderModalTitle">Request Your Commercial Website</h3>
         </div>
         <button type="button" id="closeOrderModal" class="btn btn-sage-outline btn-sm">✕ Close</button>
       </div>
 
       <p class="modal-note">
-        No automatic payment is charged here. After reviewing your requirements, we will contact you to discuss details and send a confirmed quotation.
+        Submitting an enquiry does not automatically charge you. We review your requirements, discuss hosting/domain/maintenance options, and send a confirmed quotation before work begins.
       </p>
 
       <form id="clientOrderForm" novalidate>
@@ -526,7 +526,7 @@
           </div>
           <div class="form-group">
             <label for="ordBusinessName">2. Business or Organisation Name *</label>
-            <input type="text" id="ordBusinessName" name="businessName" placeholder="Company, school, shop, or personal brand" required />
+            <input type="text" id="ordBusinessName" name="businessName" placeholder="Company, hotel, restaurant, school, or brand" required />
           </div>
         </div>
 
@@ -543,45 +543,47 @@
 
         <div class="form-row">
           <div class="form-group">
-            <label for="ordCategory">5. Website Category *</label>
+            <label for="ordCategory">5. Website Product *</label>
             <select id="ordCategory" name="category" required>
-              <option value="Restaurant Websites">Restaurant Websites</option>
-              <option value="Online Shop / E-commerce Websites">Online Shop / E-commerce Websites</option>
-              <option value="Hotel and Hospitality Websites">Hotel and Hospitality Websites</option>
-              <option value="School and Educational Websites">School and Educational Websites</option>
-              <option value="Company and Corporate Websites">Company and Corporate Websites</option>
-              <option value="Personal Portfolio Websites">Personal Portfolio Websites</option>
-              <option value="Real Estate Websites">Real Estate Websites</option>
-              <option value="Business and Service Websites">Business and Service Websites</option>
-              <option value="Custom Website Solutions">Custom Website Solutions</option>
+              <option value="Restaurant Websites">1. Restaurant Websites (Flagship 3D)</option>
+              <option value="Hotel and Hospitality Websites">2. Hotel &amp; Apartments Websites (Flagship 3D)</option>
+              <option value="Online Shop / E-commerce Websites">3. E-commerce / Online Shop</option>
+              <option value="Real Estate Websites">4. Real Estate Websites</option>
+              <option value="School and Educational Websites">5. School / Education Websites</option>
+              <option value="Company and Corporate Websites">6. Corporate / Company Websites</option>
+              <option value="Personal Portfolio Websites">7. Personal Portfolio Websites</option>
+              <option value="Business and Service Websites">8. Business / Professional Services Websites</option>
             </select>
           </div>
           <div class="form-group">
-            <label for="ordPackage">6. Selected Package *</label>
-            <select id="ordPackage" name="package" required>
+            <label for="ordPurchaseType">6. Purchasing Option *</label>
+            <select id="ordPurchaseType" name="purchaseType" required>
+              <option value="BUY AS DISPLAYED">BUY AS DISPLAYED (Exact Design + Business Setup)</option>
+              <option value="CUSTOMISE THIS WEBSITE" selected>CUSTOMISE THIS WEBSITE (Tailored Branding &amp; Features)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ordPackage">7. Package Level</label>
+            <select id="ordPackage" name="package">
               <option value="BASIC">BASIC — Starting Presence</option>
               <option value="PROFESSIONAL" selected>PROFESSIONAL — Business Growth</option>
               <option value="PREMIUM">PREMIUM — Advanced &amp; Custom</option>
-              <option value="CUSTOM QUOTATION">Not Sure / Request Custom Quotation</option>
+              <option value="CUSTOM QUOTATION">Request Custom Quotation</option>
             </select>
           </div>
-        </div>
-
-        <div class="form-row">
           <div class="form-group">
-            <label for="ordColors">7. Preferred Website Colours</label>
-            <input type="text" id="ordColors" name="colors" placeholder="e.g. Ivory & Gold, Navy & White, Brand colours" />
-          </div>
-          <div class="form-group">
-            <label for="ordPages">9. Number of Pages / Estimated Size</label>
-            <input type="text" id="ordPages" name="pages" placeholder="e.g. 1 page, 5 pages, 10+ pages" />
+            <label for="ordTimeframe">8. Required Delivery Timeframe *</label>
+            <input type="text" id="ordTimeframe" name="timeframe" placeholder="e.g. Within 2 weeks, Next month, Flexible" required />
           </div>
         </div>
 
         <div class="form-row">
           <div class="form-group">
-            <label for="ordFeatures">8. Desired Website Features</label>
-            <input type="text" id="ordFeatures" name="features" placeholder="e.g. Booking form, menu, product catalogue, WhatsApp" />
+            <label for="ordColors">9. Preferred Website Colours</label>
+            <input type="text" id="ordColors" name="colors" placeholder="e.g. Pearl Ivory & Gold, Brand colours" />
           </div>
           <div class="form-group">
             <label for="ordBudget">10. Estimated Budget Range</label>
@@ -590,19 +592,19 @@
         </div>
 
         <div class="form-group">
-          <label for="ordCustomNotes">11. Customisations &amp; Additional Requirements *</label>
-          <textarea id="ordCustomNotes" name="customNotes" rows="3" placeholder="Tell us what you want changed or customised (different colours, layouts, additional pages, booking features, product catalogues, or special business requirements)..." required></textarea>
+          <label for="ordCustomNotes">11. Customisations, Additional Functionality &amp; Notes *</label>
+          <textarea id="ordCustomNotes" name="customNotes" rows="3" placeholder="Describe any customisations (logo, photos, videos, menus, prices, extra pages, booking/ordering features, or domain/hosting needs)..." required></textarea>
         </div>
 
         <button type="submit" class="btn btn-champagne btn-shimmer" style="width:100%;">
-          SUBMIT REQUEST
+          SUBMIT ENQUIRY
         </button>
 
         <p id="orderFeedback" class="form-feedback" aria-live="polite"></p>
       </form>
     </div>
   </div>
-
+                
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-inner">
