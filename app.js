@@ -269,20 +269,20 @@ function initShowroomSlideshow() {
 }
 
 /* --------------------------------------------------------------------------
-   6. AUTO-POPULATING 11-FIELD CLIENT ORDERING MODAL & FORM SUBMISSION
+   6. AUTO-POPULATING CLIENT ORDERING MODAL & FORM SUBMISSION
    -------------------------------------------------------------------------- */
-window.openOrderModal = function (categoryName, packageTier) {
+window.openOrderModal = function (categoryName, purchaseOption) {
   const modal = document.getElementById("orderModal");
   const catSelect = document.getElementById("ordCategory");
-  const pkgSelect = document.getElementById("ordPackage");
+  const typeSelect = document.getElementById("ordPurchaseType");
   const feedback = document.getElementById("orderFeedback");
 
   if (feedback) feedback.textContent = "";
   if (catSelect && categoryName) {
     catSelect.value = categoryName;
   }
-  if (pkgSelect && packageTier) {
-    pkgSelect.value = packageTier;
+  if (typeSelect && purchaseOption && (purchaseOption === "BUY AS DISPLAYED" || purchaseOption === "CUSTOMISE THIS WEBSITE")) {
+    typeSelect.value = purchaseOption;
   }
   if (modal) {
     modal.classList.add("open");
@@ -292,8 +292,12 @@ window.openOrderModal = function (categoryName, packageTier) {
 
 window.orderFromPricing = function (packageTier) {
   const pricingCat = document.getElementById("pricingCategorySelect");
+  const pkgSelect = document.getElementById("ordPackage");
   const selectedCategory = pricingCat ? pricingCat.value : "Company and Corporate Websites";
-  openOrderModal(selectedCategory, packageTier);
+  if (pkgSelect && packageTier) {
+    pkgSelect.value = packageTier;
+  }
+  openOrderModal(selectedCategory, "CUSTOMISE THIS WEBSITE");
 };
 
 function initOrderModalAndForm() {
@@ -329,32 +333,32 @@ function initOrderModalAndForm() {
     const email = document.getElementById("ordEmail").value.trim();
     const phone = document.getElementById("ordPhone").value.trim();
     const category = document.getElementById("ordCategory").value;
+    const purchaseType = document.getElementById("ordPurchaseType").value;
     const pkg = document.getElementById("ordPackage").value;
+    const timeframe = document.getElementById("ordTimeframe").value.trim();
     const colors = document.getElementById("ordColors").value.trim() || "Open to recommendation";
-    const features = document.getElementById("ordFeatures").value.trim() || "Standard package features";
-    const pages = document.getElementById("ordPages").value.trim() || "To be discussed";
     const budget = document.getElementById("ordBudget").value.trim() || "Requesting quotation";
     const customNotes = document.getElementById("ordCustomNotes").value.trim();
 
-    if (!fullName || !businessName || !email || !phone || !customNotes) {
+    if (!fullName || !businessName || !email || !phone || !timeframe || !customNotes) {
       feedback.style.color = "#b91c1c";
       feedback.textContent = "Please complete all required fields marked with *.";
       return;
     }
 
     feedback.style.color = "var(--sage-dark)";
-    feedback.textContent = "Submitting your website request...";
+    feedback.textContent = "Submitting your website enquiry...";
 
     const summaryText =
       `Full Name: ${fullName}\n` +
       `Business/Organisation: ${businessName}\n` +
       `Email: ${email}\n` +
       `WhatsApp/Phone: ${phone}\n` +
-      `Website Category: ${category}\n` +
-      `Selected Package: ${pkg}\n` +
+      `Website Product: ${category}\n` +
+      `Purchasing Option: ${purchaseType}\n` +
+      `Package Level: ${pkg}\n` +
+      `Delivery Timeframe: ${timeframe}\n` +
       `Preferred Colours: ${colors}\n` +
-      `Desired Features: ${features}\n` +
-      `Estimated Pages: ${pages}\n` +
       `Budget Range: ${budget}\n\n` +
       `Customisations & Requirements:\n${customNotes}`;
 
@@ -363,16 +367,16 @@ function initOrderModalAndForm() {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
-          _subject: `Website Order Request: ${businessName} (${category} - ${pkg})`,
+          _subject: `SIDIBAY Enquiry: ${businessName} (${category} - ${purchaseType})`,
           Full_Name: fullName,
           Business_Name: businessName,
           Email: email,
           Phone_WhatsApp: phone,
-          Website_Category: category,
-          Selected_Package: pkg,
+          Website_Product: category,
+          Purchasing_Option: purchaseType,
+          Package_Level: pkg,
+          Delivery_Timeframe: timeframe,
           Preferred_Colors: colors,
-          Desired_Features: features,
-          Estimated_Pages: pages,
           Budget_Range: budget,
           Custom_Requirements: customNotes
         })
@@ -380,7 +384,7 @@ function initOrderModalAndForm() {
 
       if (res.ok) {
         feedback.style.color = "#15803d";
-        feedback.textContent = "✓ Request received! We will review your requirements and contact you shortly with a quotation.";
+        feedback.textContent = "✓ Enquiry received! We will review your requirements and contact you shortly with a quotation.";
         form.reset();
         return;
       }
@@ -388,7 +392,7 @@ function initOrderModalAndForm() {
       // Fallback to direct Gmail / Mailto if offline or blocked
     }
 
-    const sub = encodeURIComponent(`Website Request: ${businessName} — ${category}`);
+    const sub = encodeURIComponent(`Website Enquiry: ${businessName} — ${category}`);
     const body = encodeURIComponent(summaryText);
     const gmailUrl = `https://google.com{sub}&body=${body}`;
     feedback.innerHTML = `Please confirm delivery via <a href="${gmailUrl}" target="_blank" rel="noopener" style="color:var(--sage-dark); font-weight:700; text-decoration:underline;">Gmail ↗</a> or <a href="mailto:osmansidibay6@https://gmail.com{sub}&body=${body}" style="color:var(--sage-dark); font-weight:700; text-decoration:underline;">Default Email App</a>.`;
